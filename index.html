@@ -1,73 +1,169 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>CA Hitarth Patil - Nashik</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #0b1c2d;
-            color: white;
-            text-align: center;
-        }
-        header {
-            background: #071422;
-            padding: 20px;
-            font-size: 22px;
-            color: #d4af37;
-        }
-        section {
-            padding: 50px 20px;
-        }
-        h1 {
-            color: #d4af37;
-        }
-        .card {
-            background: #132c46;
-            padding: 20px;
-            margin: 20px auto;
-            width: 80%;
-            max-width: 300px;
-            border-radius: 8px;
-        }
-        footer {
-            background: #071422;
-            padding: 15px;
-            font-size: 14px;
-            color: #aaa;
-        }
-    </style>
+<title>CA Hitarth Patil | Nashik</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:#0b1c2d;
+color:white;
+scroll-behavior:smooth;
+}
+
+header{
+background:#071422;
+padding:20px;
+text-align:center;
+color:#d4af37;
+font-size:22px;
+letter-spacing:1px;
+font-weight:bold;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+background:linear-gradient(to right,#0b1c2d,#122b45);
+}
+
+.hero h1{
+font-size:34px;
+color:#d4af37;
+}
+
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+.services{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:#132c46;
+padding:25px;
+border-radius:10px;
+width:280px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h2{
+color:#d4af37;
+}
+
+.contact{
+background:#071422;
+padding:40px 20px;
+}
+
+.contact h2{
+color:#d4af37;
+}
+
+.footer{
+background:#050e18;
+padding:15px;
+text-align:center;
+color:#aaa;
+font-size:14px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.whatsapp:hover{
+background:#1ebc59;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:26px;
+}
+.services{
+flex-direction:column;
+align-items:center;
+}
+}
+
+</style>
 </head>
+
 <body>
 
 <header>
-    CA Hitarth Patil
+CA Hitarth Patil | Chartered Accountant
 </header>
 
+<div class="hero">
+<h1>Advanced & Affordable CA Services in Nashik</h1>
+<p>Expert solutions in Direct Tax, Indirect Tax & Audit with integrity, precision and professionalism.</p>
+</div>
+
 <section>
-    <h1>Advanced & Affordable CA Services in Nashik</h1>
-    <p>Professional services in Direct Tax, Indirect Tax and Audit.</p>
+<h2 style="color:#d4af37;">Our Services</h2>
+<div class="services">
+<div class="card">
+<h2>Direct Tax</h2>
+<p>Income Tax Filing, Planning & Advisory Services</p>
+</div>
+
+<div class="card">
+<h2>Indirect Tax</h2>
+<p>GST Registration, Compliance & Consultancy</p>
+</div>
+
+<div class="card">
+<h2>Audit</h2>
+<p>Statutory Audit, Internal Audit & Financial Reporting</p>
+</div>
+</div>
 </section>
 
 <section>
-    <div class="card">
-        <h2>Direct Tax</h2>
-        <p>Income tax planning & filing</p>
-    </div>
-    <div class="card">
-        <h2>Indirect Tax</h2>
-        <p>GST registration & compliance</p>
-    </div>
-    <div class="card">
-        <h2>Audit</h2>
-        <p>Statutory & Internal audit services</p>
-    </div>
+<h2 style="color:#d4af37;">Why Choose Us</h2>
+<p>✔ Experienced Professionals<br>
+✔ Transparent & Cost Effective Services<br>
+✔ Timely Compliance<br>
+✔ Personalized Financial Solutions</p>
 </section>
 
-<footer>
-    © 2026 CA Hitarth Patil | Nashik
-</footer>
+<div class="contact">
+<h2>Contact Us</h2>
+<p>Nashik, Maharashtra</p>
+<p>📞 7666746959</p>
+<p>📧 your-email@gmail.com</p>
+</div>
+
+<div class="footer">
+© 2026 CA Hitarth Patil | All Rights Reserved
+</div>
+
+<a class="whatsapp" 
+href="https://wa.me/917666746959" 
+target="_blank">
+Chat on WhatsApp
+</a>
 
 </body>
 </html>
